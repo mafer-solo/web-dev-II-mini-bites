@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Mini Hot Dogs placeholder image">
+  <rect width="400" height="300" fill="#d0541a"/>
+  <circle cx="200" cy="130" r="80" fill="#ffffff" opacity="0.25"/>
+  <text x="200" y="160" font-size="90" text-anchor="middle">🌭</text>
+  <text x="200" y="260" font-size="26" font-family="Georgia, serif" fill="#ffffff" text-anchor="middle">Mini Hot Dogs</text>
+</svg>

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "mini-burgers",
+    "name": "Mini Burgers",
+    "description": "Soft brioche buns with a juicy beef patty, cheese and our house sauce.",
+    "price": 18.0,
+    "unit": "pack of 10",
+    "image": "/images/mini-burgers.svg"
+  },
+  {
+    "id": "mini-hotdogs",
+    "name": "Mini Hot Dogs",
+    "description": "Little sausages in soft rolls with ketchup, mustard and crispy onions.",
+    "price": 15.0,
+    "unit": "pack of 10",
+    "image": "/images/mini-hotdogs.svg"
+  },
+  {
+    "id": "mini-empanadas",
+    "name": "Mini Empanadas",
+    "description": "Golden pastry filled with seasoned beef or cheese, served with salsa.",
+    "price": 14.0,
+    "unit": "pack of 10",
+    "image": "/images/mini-empanadas.svg"
+  },
+  {
+    "id": "mini-wraps",
+    "name": "Mini Wraps",
+    "description": "Bite-size tortilla wraps with chicken, salad and a creamy dressing.",
+    "price": 13.0,
+    "unit": "pack of 10",
+    "image": "/images/mini-wraps.svg"
+  },
+  {
+    "id": "mini-sandwiches",
+    "name": "Mini Sandwiches",
+    "description": "Classic finger sandwiches with ham, cheese and fresh fillings.",
+    "price": 12.0,
+    "unit": "pack of 10",
+    "image": "/images/mini-sandwiches.svg"
+  }
+]
