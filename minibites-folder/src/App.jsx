@@ -1,4 +1,3 @@
-
 // https://react.dev/reference/react/useEffect
 
 import { useEffect, useState } from 'react';
@@ -81,7 +80,7 @@ export default function App() {
         )}
       </main>
       <footer className="footer">
-        <p>© 2026 Little Bits ETJ – Latin Love. Student project for Web Dev II.</p>
+        <p>© 2026 Little Bites by ETJ. Student project for Web Dev II.</p>
       </footer>
     </>
   );
