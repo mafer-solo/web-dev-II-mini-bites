@@ -2,7 +2,7 @@
   "name": "mini-bites",
   "private": true,
   "version": "1.0.0",
-  "description": "Mini Bites - responsive ordering app for Little Bits ETJ - Latin Love (React + Express)",
+  "description": "Mini Bites - responsive ordering app for Little Bites by ETJ (React + Express)",
   "type": "module",
   "scripts": {
     "dev": "concurrently -n server,client -c yellow,cyan \"npm:server\" \"npm:client\"",
