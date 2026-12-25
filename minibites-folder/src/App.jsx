@@ -1,3 +1,7 @@
+// Mini Bites – main React component
+// Reference: written with assistance from Claude (Anthropic, 2026) [Large language model].
+// Available at: https://claude.ai
+// Data fetching with useEffect based on the React documentation: "useEffect",
 // https://react.dev/reference/react/useEffect
 
 import { useEffect, useState } from 'react';
