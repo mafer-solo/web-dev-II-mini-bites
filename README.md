@@ -45,8 +45,3 @@ The CSS mobile-first, so the base styles are for phones
 - Maria Fernanda Aragundi Ramos
 - Student of Bath Spa University
 - Second year
-
-
-
-    
-  
